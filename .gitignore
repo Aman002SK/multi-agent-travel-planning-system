@@ -1,0 +1,40 @@
+# ============================================================
+# Multi-Agent Travel Planner — .gitignore
+# ============================================================
+
+# Environment variables (NEVER commit!)
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/secrets.toml

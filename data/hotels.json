@@ -1,0 +1,145 @@
+[
+  {
+    "hotel_id": "HT001",
+    "name": "The Grand Californian",
+    "city": "Los Angeles",
+    "city_codes": ["LAX", "LA", "LOS ANGELES"],
+    "star_rating": 5,
+    "address": "123 Sunset Blvd, Los Angeles, CA 90028",
+    "price_per_night_usd": 299.00,
+    "amenities": ["Pool", "Spa", "Gym", "Free WiFi", "Valet Parking", "Restaurant", "Bar"],
+    "rooms_available": 15
+  },
+  {
+    "hotel_id": "HT002",
+    "name": "Pacific Coast Inn",
+    "city": "Los Angeles",
+    "city_codes": ["LAX", "LA", "LOS ANGELES"],
+    "star_rating": 3,
+    "address": "456 Pacific Ave, Los Angeles, CA 90291",
+    "price_per_night_usd": 125.00,
+    "amenities": ["Free WiFi", "Parking", "Breakfast Included"],
+    "rooms_available": 30
+  },
+  {
+    "hotel_id": "HT003",
+    "name": "Hollywood Heights Hotel",
+    "city": "Los Angeles",
+    "city_codes": ["LAX", "LA", "LOS ANGELES"],
+    "star_rating": 4,
+    "address": "789 Hollywood Blvd, Los Angeles, CA 90028",
+    "price_per_night_usd": 189.00,
+    "amenities": ["Pool", "Gym", "Free WiFi", "Rooftop Bar"],
+    "rooms_available": 20
+  },
+  {
+    "hotel_id": "HT004",
+    "name": "Manhattan Luxury Suites",
+    "city": "New York",
+    "city_codes": ["JFK", "LGA", "EWR", "NYC", "NEW YORK"],
+    "star_rating": 5,
+    "address": "100 Fifth Ave, New York, NY 10011",
+    "price_per_night_usd": 450.00,
+    "amenities": ["Concierge", "Spa", "Gym", "Free WiFi", "Restaurant", "Room Service"],
+    "rooms_available": 10
+  },
+  {
+    "hotel_id": "HT005",
+    "name": "Brooklyn Budget Stay",
+    "city": "New York",
+    "city_codes": ["JFK", "LGA", "EWR", "NYC", "NEW YORK"],
+    "star_rating": 2,
+    "address": "22 Atlantic Ave, Brooklyn, NY 11217",
+    "price_per_night_usd": 89.00,
+    "amenities": ["Free WiFi", "24-hour Reception"],
+    "rooms_available": 50
+  },
+  {
+    "hotel_id": "HT006",
+    "name": "Midtown Business Hotel",
+    "city": "New York",
+    "city_codes": ["JFK", "LGA", "EWR", "NYC", "NEW YORK"],
+    "star_rating": 4,
+    "address": "350 W 42nd St, New York, NY 10036",
+    "price_per_night_usd": 265.00,
+    "amenities": ["Business Center", "Gym", "Free WiFi", "Restaurant"],
+    "rooms_available": 25
+  },
+  {
+    "hotel_id": "HT007",
+    "name": "London Crown Hotel",
+    "city": "London",
+    "city_codes": ["LHR", "LGW", "STN", "LONDON"],
+    "star_rating": 4,
+    "address": "10 Buckingham Gate, London, SW1E 6LA",
+    "price_per_night_usd": 220.00,
+    "amenities": ["Free WiFi", "Gym", "Restaurant", "Bar"],
+    "rooms_available": 20
+  },
+  {
+    "hotel_id": "HT008",
+    "name": "Covent Garden Boutique",
+    "city": "Delhi",
+    "city_codes": ["LHR","Bamgalore", "LGW", "STN", "LONDON"],
+    "star_rating": 3,
+    "address": "5 Rose St, Covent Garden, Delhi WC2E 9EB",
+    "price_per_night_usd": 150.00,
+    "amenities": ["Free WiFi", "24-hour Reception", "Breakfast"],
+    "rooms_available": 18
+  },
+  {
+    "hotel_id": "HT009",
+    "name": "Bangalore Lakefront Hotel",
+    "city": "Bangalore",
+    "city_codes": ["ORD", "Bangalore", "MDW", "CHICAGO"],
+    "star_rating": 4,
+    "address": "900 N Michigan Ave, Bangalore, IL 60611",
+    "price_per_night_usd": 199.00,
+    "amenities": ["Pool", "Gym", "Free WiFi", "Restaurant", "Lake View"],
+    "rooms_available": 22
+  },
+  {
+    "hotel_id": "HT010",
+    "name": "Mumbai Beach Resort",
+    "city": "Mumbai",
+    "city_codes": ["MIA","Mumbai", "FLL", "MIAMI"],
+    "star_rating": 5,
+    "address": "1 Ocean Drive, Mumbai Beach, FL 33139",
+    "price_per_night_usd": 380.00,
+    "amenities": ["Beach Access", "Pool", "Spa", "Free WiFi", "Multiple Restaurants"],
+    "rooms_available": 12
+  },
+  {
+    "hotel_id": "HT011",
+    "name": "South Beach Budget Inn",
+    "city": "Miami",
+    "city_codes": ["MIA", "FLL", "MIAMI"],
+    "star_rating": 2,
+    "address": "400 Collins Ave, Miami Beach, FL 33139",
+    "price_per_night_usd": 95.00,
+    "amenities": ["Free WiFi", "Pool"],
+    "rooms_available": 40
+  },
+  {
+    "hotel_id": "HT012",
+    "name": "Seattle Pike Place Inn",
+    "city": "Seattle",
+    "city_codes": ["SEA", "SEATTLE"],
+    "star_rating": 3,
+    "address": "88 Pike St, Seattle, WA 98101",
+    "price_per_night_usd": 160.00,
+    "amenities": ["Free WiFi", "Gym", "Coffee Bar"],
+    "rooms_available": 28
+  },
+  {
+    "hotel_id": "HT013",
+    "name": "San Francisco Bay View",
+    "city": "San Francisco",
+    "city_codes": ["SFO", "OAK", "SJC", "SAN FRANCISCO", "SF"],
+    "star_rating": 4,
+    "address": "333 Market St, San Francisco, CA 94105",
+    "price_per_night_usd": 245.00,
+    "amenities": ["Bay View", "Free WiFi", "Gym", "Restaurant"],
+    "rooms_available": 20
+  }
+]

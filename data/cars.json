@@ -1,0 +1,156 @@
+[
+  {
+    "car_id": "CR001",
+    "provider": "QuickRent",
+    "model": "Toyota Corolla",
+    "category": "economy",
+    "city": "Los Angeles",
+    "city_codes": ["LAX", "LA", "LOS ANGELES"],
+    "price_per_day_usd": 45.00,
+    "features": ["A/C", "Automatic", "Bluetooth", "USB Charging"],
+    "cars_available": 15
+  },
+  {
+    "car_id": "CR002",
+    "provider": "SpeedWheels",
+    "model": "Honda Civic",
+    "category": "compact",
+    "city": "Los Angeles",
+    "city_codes": ["LAX", "LA", "LOS ANGELES"],
+    "price_per_day_usd": 55.00,
+    "features": ["A/C", "Automatic", "GPS Navigation", "Backup Camera"],
+    "cars_available": 10
+  },
+  {
+    "car_id": "CR003",
+    "provider": "LuxDrive",
+    "model": "BMW 5 Series",
+    "category": "luxury",
+    "city": "Los Angeles",
+    "city_codes": ["LAX", "LA", "LOS ANGELES"],
+    "price_per_day_usd": 185.00,
+    "features": ["A/C", "Automatic", "GPS", "Leather Seats", "Sunroof", "Premium Sound"],
+    "cars_available": 5
+  },
+  {
+    "car_id": "CR004",
+    "provider": "QuickRent",
+    "model": "Chevrolet Malibu",
+    "category": "midsize",
+    "city": "Los Angeles",
+    "city_codes": ["LAX", "LA", "LOS ANGELES"],
+    "price_per_day_usd": 72.00,
+    "features": ["A/C", "Automatic", "Bluetooth", "Backup Camera"],
+    "cars_available": 8
+  },
+  {
+    "car_id": "CR005",
+    "provider": "BudgetWheels",
+    "model": "Toyota Corolla",
+    "category": "economy",
+    "city": "New York",
+    "city_codes": ["JFK", "LGA", "EWR", "NYC", "NEW YORK"],
+    "price_per_day_usd": 65.00,
+    "features": ["A/C", "Automatic", "Bluetooth"],
+    "cars_available": 20
+  },
+  {
+    "car_id": "CR006",
+    "provider": "MetroRent",
+    "model": "Ford Escape",
+    "category": "suv",
+    "city": "Mumbai",
+    "city_codes": ["JFK", "Mumbai","LGA", "EWR", "NYC", "NEW YORK"],
+    "price_per_day_usd": 95.00,
+    "features": ["A/C", "Automatic", "GPS", "All-Wheel Drive", "Third Row Seating"],
+    "cars_available": 7
+  },
+  {
+    "car_id": "CR007",
+    "provider": "LuxDrive",
+    "model": "Mercedes C-Class",
+    "category": "luxury",
+    "city": "Bangalore",
+    "city_codes": ["JFK","Bangalore", "LGA", "EWR", "NYC", "NEW YORK"],
+    "price_per_day_usd": 210.00,
+    "features": ["A/C", "Automatic", "GPS", "Leather", "Heated Seats", "Driver Assist"],
+    "cars_available": 3
+  },
+  {
+    "car_id": "CR008",
+    "provider": "LondonWheels",
+    "model": "Vauxhall Corsa",
+    "category": "economy",
+    "city": "London",
+    "city_codes": ["LHR", "LGW", "STN", "LONDON"],
+    "price_per_day_usd": 50.00,
+    "features": ["A/C", "Manual", "Bluetooth"],
+    "cars_available": 25
+  },
+  {
+    "car_id": "CR009",
+    "provider": "LondonWheels",
+    "model": "Ford Focus",
+    "category": "compact",
+    "city": "London",
+    "city_codes": ["LHR", "LGW", "STN", "LONDON"],
+    "price_per_day_usd": 68.00,
+    "features": ["A/C", "Manual", "GPS", "Bluetooth"],
+    "cars_available": 12
+  },
+  {
+    "car_id": "CR010",
+    "provider": "ChiRent",
+    "model": "Honda CR-V",
+    "category": "suv",
+    "city": "Chicago",
+    "city_codes": ["ORD", "MDW", "CHICAGO"],
+    "price_per_day_usd": 88.00,
+    "features": ["A/C", "Automatic", "GPS", "All-Wheel Drive"],
+    "cars_available": 10
+  },
+  {
+    "car_id": "CR011",
+    "provider": "SunRent",
+    "model": "Chevrolet Spark",
+    "category": "economy",
+    "city": "Miami",
+    "city_codes": ["MIA", "FLL", "MIAMI"],
+    "price_per_day_usd": 40.00,
+    "features": ["A/C", "Automatic", "Bluetooth"],
+    "cars_available": 30
+  },
+  {
+    "car_id": "CR012",
+    "provider": "SunRent",
+    "model": "Chrysler Pacifica",
+    "category": "van",
+    "city": "Miami",
+    "city_codes": ["MIA", "FLL", "MIAMI"],
+    "price_per_day_usd": 120.00,
+    "features": ["A/C", "Automatic", "GPS", "Stow-and-Go Seating", "7 Passengers"],
+    "cars_available": 6
+  },
+  {
+    "car_id": "CR013",
+    "provider": "PacificRent",
+    "model": "Toyota Prius",
+    "category": "compact",
+    "city": "Seattle",
+    "city_codes": ["SEA", "SEATTLE"],
+    "price_per_day_usd": 60.00,
+    "features": ["A/C", "Automatic", "Hybrid", "Bluetooth", "GPS"],
+    "cars_available": 14
+  },
+  {
+    "car_id": "CR014",
+    "provider": "BayRent",
+    "model": "Tesla Model 3",
+    "category": "midsize",
+    "city": "San Francisco",
+    "city_codes": ["SFO", "OAK", "SJC", "SAN FRANCISCO", "SF"],
+    "price_per_day_usd": 130.00,
+    "features": ["Autopilot", "Full Electric", "Supercharger Access", "GPS", "Bluetooth"],
+    "cars_available": 8
+  }
+]
